@@ -1,0 +1,3 @@
+101, Ravi, CSE
+102, Priya, ISE
+103, Rahul, ECE
